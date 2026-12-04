@@ -1,5 +1,13 @@
 # Spring Data REST API
 
+[![Maven Build](https://github.com/dboeckli/spring-6-data-rest/actions/workflows/maven-build.yml/badge.svg)](https://github.com/dboeckli/spring-6-data-rest/actions/workflows/maven-build.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_spring-6-data-rest&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=dboeckli_spring-6-data-rest)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_spring-6-data-rest&metric=coverage)](https://sonarcloud.io/summary/new_code?id=dboeckli_spring-6-data-rest)
+[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_spring-6-data-rest&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_spring-6-data-rest)
+[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_spring-6-data-rest&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_spring-6-data-rest)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_spring-6-data-rest&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_spring-6-data-rest)
+
 ## Abstract
 
 Spring Boot 4 application (Java 25) exposing a Spring Data REST API for the `Beer` entity under the
@@ -177,7 +185,7 @@ repo, starts opencode, and connects the IntelliJ, Kubernetes and Docker MCP serv
 Allow the kit source (GitHub without cloning):
 
 ```powershell
-sbx settings set kit.allowedSources --% "[\"docker.io/\",\"codeberg.org/dboeckli/\"]"
+sbx settings set kit.allowedSources --% "[\"docker.io/\",\"github.com/dboeckli/\",\"codeberg.org/dboeckli/\"]"
 ```
 
 Start a new sandbox:
@@ -204,3 +212,7 @@ Run the `SfgRestfulBreweryApplication` run configuration in IntelliJ
 - H2 console: http://localhost:8084/h2-console
 - Web interface: http://localhost:8084/web/beers
 
+## Credits
+
+Many thanks to **John Thompson** ([@springframeworkguru](https://github.com/springframeworkguru), [springframework.guru](https://springframework.guru))
+for his excellent Spring Framework / Spring Boot courses on Udemy.
