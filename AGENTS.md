@@ -70,7 +70,7 @@ is needed here. On a normal host (Windows/CI) this does not apply either.
   artifactId, namespace `spring-6-data-rest`. The `k8s/` directory is a legacy raw-manifest source;
   prefer Helm.
 - CI (`.github/workflows/`): `maven-build.yml` builds + deploys snapshots and triggers
-  `deploy-and-test-cluster.yml`; `release.yml` runs `mvn release:prepare release:perform` on
+  `deploy-and-test-cluster.yml`; `release.yml` runs `./mvnw release:prepare release:perform` on
   main/master only (version must be `-SNAPSHOT`); SonarCloud analysis runs in the `analyze` job.
 - Docker/Helm registry is Docker Hub (`domboeckli`). Update tooling: `.github/renovate.json` +
   `.github/dependabot.yml`; validate Renovate config with `renovate-config-validator`.
